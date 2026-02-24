@@ -1,1 +1,1 @@
-XBot X releases
+XBot X App releases
